@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profile Screen</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+    .profile-container {
+      width: 500px;
+      background: pink;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 10px;
+      position: relative;
+    }
+    .profile-name {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      font-size: 24px;
+      font-weight: bold;
+      color: #2c3e50;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-transform: uppercase;
+    }
+    .profile-fields {
+      margin-top: 60px;
+    }
+    .field {
+      margin-bottom: 15px;
+    }
+    .field label {
+      font-weight: 100;
+      display: block;
+      margin-bottom: 5px;
+    }
+    .field input {
+      width: 100%;
+      padding: 10px 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="profile-container">
+    <div class="profile-name">NAME</div>
+    <div class="profile-fields">
+      <div class="field">
+        <label>Username</label>
+        <input type="text" value="johndoe" readonly />
+      </div>
+      <div class="field">
+        <label>Email</label>
+        <input type="email" value="johndoe@example.com" readonly />
+      </div>
+      <div class="field">
+        <label>Phone</label>
+        <input type="tel" value="+1 234 567 890" readonly />
+      </div>
+    </div>
+  </div>
+</body>
+</html>

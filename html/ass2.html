@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Navigation Bar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 40px;
+      background-color: #fafafa;
+    }
+    .nav-bar {
+      display: flex;
+      gap: 30px;
+      background-color: #fff;
+      padding: 15px 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: max-content;
+    }
+    .nav-item {
+      font-size: 18px;
+      color: #333;
+      text-decoration: none;
+      font-weight: normal;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      padding-bottom: 2px;
+    }
+    .nav-item:hover {
+      font-weight: bold;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav-bar">
+    <a href="#" class="nav-item">About</a>
+    <a href="#" class="nav-item">Project details</a>
+    <a href="#" class="nav-item">Skills</a>
+    <a href="#" class="nav-item">Recommendations</a>
+  </nav>
+</body>
+</html>

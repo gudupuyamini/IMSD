@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recommendations with New Entry</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f7fafc;
+      display: flex;
+      justify-content: center;
+      padding: 40px;
+    }
+    .recommendations-container {
+      background: white;
+      width: 500px;
+      border-radius: 12px;
+      box-shadow: 0 5px 14px rgba(0,0,0,0.1);
+      padding: 30px 25px;
+    }
+    .recommendations-title {
+      font-size: 26px;
+      font-weight: 700;
+      color: #2b3a42;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+    .recommendation-item {
+      background: #e6f0fa;
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 7px rgba(0,0,0,0.04);
+    }
+    .recommender-name {
+      font-weight: 700;
+      color: #1f2d3d;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+    .recommendation-text {
+      font-size: 15px;
+      color: #4a5a6a;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="recommendations-container" id="recommendations">
+    <div class="recommendations-title">Recommendations</div>
+
+    <div class="recommendation-item">
+      <div class="recommender-name">Emily Clarke</div>
+      <div class="recommendation-text">
+        John’s ability to solve complex problems with innovative solutions was instrumental to our project’s success.
+      </div>
+    </div>
+
+    <div class="recommendation-item">
+      <div class="recommender-name">Michael Roberts</div>
+      <div class="recommendation-text">
+        A highly skilled developer who consistently delivers quality work on time.
+      </div>
+    </div>
+
+    <div class="recommendation-item">
+      <div class="recommender-name">Samantha Lee</div>
+      <div class="recommendation-text">
+        I’ve been impressed with John’s creativity and attention to detail.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Simulate adding a new recommendation
+    const newRecommendation = {
+      name: "David Martinez",
+      text: "John's leadership and problem-solving skills made a significant difference in our project timeline."
+    };
+
+    function addRecommendation(rec) {
+      const container = document.getElementById('recommendations');
+      const div = document.createElement('div');
+      div.className = 'recommendation-item';
+
+      div.innerHTML = `
+        <div class="recommender-name">${rec.name}</div>
+        <div class="recommendation-text">${rec.text}</div>
+      `;
+
+      container.appendChild(div);
+    }
+
+    // Add new recommendation after 1 second
+    setTimeout(() => {
+      addRecommendation(newRecommendation);
+    }, 1000);
+  </script>
+</body>
+</html>
